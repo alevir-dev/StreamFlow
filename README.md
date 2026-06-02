@@ -1,159 +1,131 @@
 # 🎵 StreamFlow
 
-Sistema de streaming desenvolvido em Java com foco na prática de Programação Orientada a Objetos (POO), Interfaces, Polimorfismo e Coleções.
+Sistema de streaming desenvolvido em **Java SE**, com foco na prática de Programação Orientada a Objetos, Interfaces, Polimorfismo e Coleções.
+
+---
 
 ## 📖 Sobre o Projeto
 
-O StreamFlow é uma aplicação de console que simula uma plataforma de streaming capaz de reproduzir diferentes tipos de conteúdo, como músicas, podcasts e audiobooks.
+O StreamFlow é um projeto de estudos que simula uma plataforma de streaming capaz de reproduzir diferentes tipos de conteúdo, como músicas, podcasts e audiobooks.
 
-O objetivo principal do projeto é aplicar conceitos fundamentais da Programação Orientada a Objetos, explorando herança, interfaces, polimorfismo, composição e gerenciamento de coleções.
-
----
-
-## 🎯 Objetivos de Aprendizado
-
-* Aplicar Programação Orientada a Objetos na prática
-* Utilizar interfaces para abstrair comportamentos
-* Explorar polimorfismo sem utilização de condicionais desnecessárias
-* Trabalhar com coleções (`List`)
-* Modelar relacionamentos entre classes
-* Praticar organização e separação de responsabilidades
-* Desenvolver pensamento arquitetural para sistemas orientados a objetos
+O principal objetivo do projeto é consolidar conhecimentos em Programação Orientada a Objetos através da aplicação prática de interfaces, polimorfismo, composição e modelagem de domínio.
 
 ---
 
-## 🚀 Funcionalidades
+## 🚀 Funcionalidades Planejadas
 
-### Usuários
-
-* Cadastrar usuário
-* Listar usuários
-
-### Playlists
-
-* Criar playlists
-* Associar playlists a usuários
-* Listar playlists
-* Remover playlists
-
-### Conteúdos
-
-* Cadastrar músicas
-* Cadastrar podcasts
-* Cadastrar audiobooks
-* Listar conteúdos
-
-### Reprodução
-
-* Reproduzir conteúdo individual
-* Reproduzir playlist completa
-* Registrar histórico de reprodução
-
-### Histórico
-
-* Listar histórico de conteúdos reproduzidos
-* Consultar reproduções realizadas pelo usuário
+| Funcionalidade                                 | Status |
+| ---------------------------------------------- | ------ |
+| Cadastro de usuários                           | ⏳      |
+| Cadastro de músicas                            | ⏳      |
+| Cadastro de podcasts                           | ⏳      |
+| Cadastro de audiobooks                         | ⏳      |
+| Criação de playlists                           | ⏳      |
+| Associação de playlists a usuários             | ⏳      |
+| Reprodução de conteúdo individual              | ⏳      |
+| Reprodução de playlists                        | ⏳      |
+| Histórico de reproduções                       | ⏳      |
+| Busca de conteúdo por título                   | ⏳      |
+| Remoção de conteúdos de playlists              | ⏳      |
+| Interfaces adicionais (Favoritável e Baixável) | ⏳      |
 
 ---
 
-## 🏗️ Conceitos Aplicados
+## 🛠️ Tecnologias
 
-### Interfaces
-
-O sistema utiliza interfaces para definir comportamentos comuns entre diferentes tipos de conteúdo.
-
-Exemplos:
-
-* Conteúdos reproduzíveis
-* Conteúdos favoritados
-* Conteúdos baixáveis
-
-### Polimorfismo
-
-Músicas, podcasts e audiobooks são tratados de forma genérica durante a reprodução, permitindo que o sistema execute comportamentos específicos sem depender de estruturas condicionais.
-
-### Coleções
-
-Utilização de listas para armazenamento de:
-
-* Usuários
-* Playlists
-* Conteúdos
-* Histórico de reproduções
-
-### Composição
-
-Relacionamento entre:
-
-* Usuário → Playlists
-* Playlist → Conteúdos
-* Usuário → Histórico
+* **Java SE**
+* **IntelliJ IDEA**
+* **Git & GitHub**
 
 ---
 
-## 📂 Estrutura do Projeto
+## 📂 Estrutura Planejada
 
-```text
-src
-├── model
-├── service
-├── interfaces
-├── enums
-└── application
+```bash
+src/
+ └── main/
+      └── java/
+           ├── app/         → ponto de entrada da aplicação
+           ├── model/       → entidades do sistema
+           ├── service/     → regras de negócio
+           ├── interfaces/  → contratos do sistema
+           └── enums/       → tipos e estados do sistema
 ```
 
 ---
 
-## 🧠 Desafios Técnicos
+## 🧠 Conceitos que serão praticados
 
-Durante o desenvolvimento foram explorados problemas comuns encontrados em sistemas reais:
-
-* Definição de responsabilidades entre classes
-* Gerenciamento de relacionamentos entre objetos
-* Reutilização de código através de abstrações
-* Uso correto de interfaces
-* Aplicação de polimorfismo
-* Controle de histórico de execução
-* Busca de objetos já existentes em vez de recriação desnecessária
-
----
-
-## 🔮 Melhorias Futuras
-
-* Persistência de dados em arquivos
-* Integração com banco de dados
-* Tratamento de exceções personalizadas
-* Sistema de busca avançada
-* Ordenação de playlists
-* Estatísticas de reprodução
-* Interface gráfica
-* API REST com Spring Boot
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-* Java
-* IntelliJ IDEA
-* Git
-* GitHub
-
----
-
-## 📚 Conhecimentos Exercitados
-
-* Classes e Objetos
+* Programação Orientada a Objetos
 * Encapsulamento
 * Herança
 * Polimorfismo
 * Interfaces
 * Classes Abstratas
-* Coleções (`List`)
-* Organização em camadas
-* Boas práticas de programação
+* Composição
+* Coleções com ArrayList
+* Arquitetura em camadas
+* Modelagem de domínio
+
+---
+
+## 📖 Modelagem Inicial
+
+### 👤 Usuário
+
+Responsável por armazenar informações do usuário da plataforma, suas playlists e histórico de reproduções.
+
+---
+
+### 📂 Playlist
+
+Responsável por armazenar diferentes conteúdos reproduzíveis.
+
+---
+
+### 🎬 Conteúdo
+
+Abstração principal para os conteúdos disponíveis na plataforma.
+
+Tipos planejados:
+
+* Música
+* Podcast
+* Audiobook
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Praticar e demonstrar:
+
+* uso correto de interfaces
+* aplicação de polimorfismo
+* modelagem de sistemas orientados a objetos
+* relacionamento entre entidades
+* gerenciamento de coleções
+* separação de responsabilidades
+
+---
+
+## 🚧 Roadmap
+
+* [ ] Implementar entidades principais
+* [ ] Implementar interfaces do sistema
+* [ ] Implementar gerenciamento de playlists
+* [ ] Implementar histórico de reproduções
+* [ ] Implementar busca por título
+* [ ] Revisar arquitetura e responsabilidades
+* [ ] Publicar versão final no GitHub
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
 
 ---
 
 ## 👨‍💻 Autor
 
-Projeto desenvolvido para consolidar conhecimentos em desenvolvimento backend com Java e aplicação de boas práticas de programação.
+Desenvolvido por **Alevir Coelho Neto**
